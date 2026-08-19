@@ -1,0 +1,126 @@
+[
+  {
+    "_id": "6e78b1e4-e469-4f88-9bc4-10152ebe8b4c",
+    "id": "6e78b1e4-e469-4f88-9bc4-10152ebe8b4c",
+    "user_id": "demo_user",
+    "situation": "someone is folowing by bike with car",
+    "risk_score": 18,
+    "risk_level": "LOW",
+    "summary": "Routine travel conditions detected with minimal direct safety concerns.",
+    "risk_factors": [
+      "Standard ambient environmental observation"
+    ],
+    "recommended_actions": [
+      "Maintain standard everyday situational awareness",
+      "Keep your phone adequately charged while traveling",
+      "Proceed calmly along your planned route"
+    ],
+    "notify_trusted_contact": false,
+    "confidence": 0.89,
+    "engine_used": "guardian_fallback_engine",
+    "location": null,
+    "created_at": "2026-08-19T05:04:02.280721+00:00"
+  },
+  {
+    "_id": "be5cbdcd-c0e2-4e0c-b5d4-de404a90a3b7",
+    "id": "be5cbdcd-c0e2-4e0c-b5d4-de404a90a3b7",
+    "user_id": "demo_user",
+    "situation": "Someone has been following me down a dark street for 10 minutes",
+    "risk_score": 74,
+    "risk_level": "HIGH",
+    "summary": "Elevated safety risk indicators detected (such as persistent following or targeted suspicious behavior). Heightened vigilance advised.",
+    "risk_factors": [
+      "Active following or stalking behavior",
+      "Evening / nighttime travel conditions"
+    ],
+    "recommended_actions": [
+      "Move promptly toward a brightly lit, populated commercial establishment or transit hub",
+      "Call or notify a trusted contact and maintain an active phone line",
+      "Change direction or cross the street to enter a public store or lobby",
+      "Avoid secluded alleys, shortcuts, or unlit paths",
+      "Keep emergency numbers pre-dialed and ready on your device"
+    ],
+    "notify_trusted_contact": true,
+    "confidence": 0.91,
+    "engine_used": "guardian_fallback_engine",
+    "location": null,
+    "created_at": "2026-08-19T04:35:47.616819+00:00"
+  },
+  {
+    "_id": "5f513e96-55ba-41ec-b0be-f4e1477f7357",
+    "id": "5f513e96-55ba-41ec-b0be-f4e1477f7357",
+    "user_id": "test_user",
+    "situation": "Someone is following me down a dark street and closing distance",
+    "risk_score": 77,
+    "risk_level": "HIGH",
+    "summary": "Elevated safety risk indicators detected (such as persistent following or targeted suspicious behavior). Heightened vigilance advised.",
+    "risk_factors": [
+      "Active following or stalking behavior",
+      "Physical approach or pursuit",
+      "Evening / nighttime travel conditions"
+    ],
+    "recommended_actions": [
+      "Move promptly toward a brightly lit, populated commercial establishment or transit hub",
+      "Call or notify a trusted contact and maintain an active phone line",
+      "Change direction or cross the street to enter a public store or lobby",
+      "Avoid secluded alleys, shortcuts, or unlit paths",
+      "Keep emergency numbers pre-dialed and ready on your device"
+    ],
+    "notify_trusted_contact": true,
+    "confidence": 0.91,
+    "engine_used": "guardian_fallback_engine",
+    "location": null,
+    "created_at": "2026-08-19T04:33:07.553613+00:00"
+  },
+  {
+    "_id": "88783f4d-8a0a-4f43-b497-8063894e0d1f",
+    "id": "88783f4d-8a0a-4f43-b497-8063894e0d1f",
+    "user_id": "test_user",
+    "situation": "Someone is following me down a dark street and closing distance",
+    "risk_score": 98,
+    "risk_level": "CRITICAL",
+    "summary": "The situation presents urgent indicators of personal safety risk requiring immediate de-escalating safety measures.",
+    "risk_factors": [
+      "Active following or stalking behavior",
+      "Physical approach or pursuit",
+      "Low visibility or evening/night environment"
+    ],
+    "recommended_actions": [
+      "Seek immediate refuge in an open, occupied business or public facility",
+      "Dial local emergency dispatch (e.g. 911 / 112) immediately if in imminent danger",
+      "Alert a trusted contact with your exact live coordinates",
+      "Do NOT attempt to confront, challenge, or engage the threatening party",
+      "Keep moving toward well-populated zones and make your presence known to security/staff"
+    ],
+    "notify_trusted_contact": true,
+    "confidence": 0.94,
+    "engine_used": "guardian_fallback_engine",
+    "location": null,
+    "created_at": "2026-08-19T04:32:05.422676"
+  },
+  {
+    "_id": "a6545bc4-e325-450e-ad7a-022a91e57821",
+    "id": "a6545bc4-e325-450e-ad7a-022a91e57821",
+    "user_id": "test_user",
+    "situation": "Someone is following me down a dark street and closing distance",
+    "risk_score": 64,
+    "risk_level": "HIGH",
+    "summary": "Elevated safety risk indicators detected (such as persistent following or targeted suspicious behavior). Heightened vigilance advised.",
+    "risk_factors": [
+      "Active following or stalking behavior",
+      "Low visibility or poorly lit environment"
+    ],
+    "recommended_actions": [
+      "Move promptly toward a brightly lit, populated commercial establishment or transit hub",
+      "Call or notify a trusted contact and maintain an active phone line",
+      "Change direction or cross the street to enter a public store or lobby",
+      "Avoid secluded alleys, shortcuts, or unlit paths",
+      "Keep emergency numbers pre-dialed and ready on your device"
+    ],
+    "notify_trusted_contact": true,
+    "confidence": 0.9,
+    "engine_used": "guardian_fallback_engine",
+    "location": null,
+    "created_at": "2026-08-19T04:31:49.199935"
+  }
+]

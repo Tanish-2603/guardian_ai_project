@@ -1,0 +1,26 @@
+[
+  {
+    "id": "9ff3e3df-5d24-4a90-b7c3-6edc731717e8",
+    "user_id": "demo_user",
+    "name": "David Miller",
+    "relationship": "Brother",
+    "phone": "+1 (555) 890-1234",
+    "email": "david.miller@example.com",
+    "preferred_method": "BOTH",
+    "is_primary": false,
+    "created_at": "2026-08-19T04:39:49.160369+00:00",
+    "_id": "10220653-e6f0-4854-ab85-41c281da82e0"
+  },
+  {
+    "id": "9c70e176-86e9-4893-a74a-a49c1f0ffdcb",
+    "user_id": "demo_user",
+    "name": "Sarah Chen",
+    "relationship": "Roommate",
+    "phone": "+1 (555) 234-5678",
+    "email": "sarah.chen@example.com",
+    "preferred_method": "SMS",
+    "is_primary": true,
+    "created_at": "2026-08-19T04:39:49.160358+00:00",
+    "_id": "804e330f-dd27-43b1-bcbb-f5ae9ea2eef2"
+  }
+]
